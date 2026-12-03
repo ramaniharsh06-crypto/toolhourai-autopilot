@@ -1,3 +1,11 @@
+## 2026-12-03 15:00 UTC
+- could not fix automatically: patch failed tests: smoke render failed:
+  scene 1 (hook): 6 words, voice 2.2s, 9 caption frames
+  scene 2 (tool): 5 words, voice 1.8s, 8 caption frames
+  scene 3 (step): 11 words, voice 4.0s, 14 caption frames
+Traceback (most recent call last):
+  File "/home/runner/work/toolhourai-autopilot/toolhourai-autopilot/tests/
+
 ## 2026-12-03 10:37 UTC
 - last run stopped on Gemini's free daily quota: not a bug, nothing to fix
 
