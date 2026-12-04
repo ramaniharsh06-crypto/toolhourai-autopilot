@@ -1,3 +1,6 @@
+## 2026-12-04 17:18 UTC
+- last run stopped on Gemini's free daily quota: not a bug, nothing to fix
+
 ## 2026-12-03 15:00 UTC
 - could not fix automatically: patch failed tests: smoke render failed:
   scene 1 (hook): 6 words, voice 2.2s, 9 caption frames
