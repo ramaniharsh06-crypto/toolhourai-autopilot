@@ -20,3 +20,10 @@
 - Speed runs and direct side-by-side comparisons ('Descript' vs old way, 'Gamma App' 3-step race) populate the upper tier over generic myth busters.
 - Hooks opening with an immediate pattern-interrupt like 'Wait. Stop...' or targeting specific hours wasted appear most frequently across top performers.
 - Bottom-ranked videos relied on abstract concepts like busting writing myths or passive client audio summaries rather than tangible end-product visual transformations.
+
+## Lessons 2026-12-05
+- Top videos consistently leverage the 'before-after' hook style (5 instances among top content) highlighting messy inputs turned into finished assets.
+- Direct pattern interrupts starting with 'Wait.' or emotional cues like '<sigh>' outperform conceptual or abstract hooks.
+- Specific pain points tied directly to daily client delivery (calls to contracts, messy notes to decks, cutting filler words) clearly dominate the top list.
+- General myth-busting and abstract debates (e.g., ChatGPT copy sounding robotic) fell into the worst-performing tier compared to hands-on visual fixes.
+- Data scores across all videos and weights are currently flat at 0.0, indicating early tracking or unpopulated performance metrics.

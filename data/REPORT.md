@@ -1,6 +1,6 @@
-# Tool Hour AI autopilot report — 2026-11-25
+# Tool Hour AI autopilot report — 2026-12-05
 
-Videos made: **8** · with stats: **8**
+Videos made: **9** · with stats: **9**
 
 ## Top videos
 | Score | Pillar | Tool | Topic |
@@ -19,13 +19,13 @@ Videos made: **8** · with stats: **8**
 - **experiments**: voice=Puck (0.0×), music_bpm=116 (0.0×), length=short (0.0×)
 
 ## Growth Analyst
-- All 8 posted videos currently have 0 views, reactions, and comments across YouTube data.
-- The sample size (8 videos) is extremely small and lacks performance variance to evaluate top-performing content.
-- The 'before-after' hook style is the most tested format so far, accounting for 5 out of 8 videos.
-- Content covers 8 different software tools with no repeated tool testing to establish a baseline.
-- Because all performance metrics and scores are zero, performance comparison across pillars, tools, and audio parameters is statistically invalid.
+- Zero distribution across all 9 videos: Every single video generated exactly 0 views, 0 reactions, 0 comments, and an engagement rate of 0.
+- Sample size is extremely small (total N=9), making statistical comparison across any variable impossible at this stage.
+- No performance differentiation by hook or format: All tested hooks (before-after N=5, stop-doing N=3, myth N=1) and 7 distinct formats remain completely unvalidated.
+- No audience baseline established for any featured software tool; all 9 tools (Notion AI, Descript, Gamma, etc.) sit at an identical score of 0.0.
+- Production experiments (Puck voice N=8, 116 BPM music N=6, varying lengths) yielded zero algorithmic impressions, indicating an operational or distribution failure rather than creative failure.
 
 **Next moves:**
-1. Verify YouTube platform integration, API settings, and video visibility to ensure performance metrics are tracking correctly.
-1. Select 1 specific tool (e.g., Notion AI or ChatGPT) and post 3 variations of it to gather consistent initial baseline data.
-1. Maintain a consistent posting schedule across a single hook style to generate measurable view and engagement signals.
+1. Audit technical channel setup and upload status on YouTube to verify whether videos are public, unlisted, restricted, or shadowbanned.
+1. Halt creative A/B testing until at least one video receives impressions, as creative variation cannot fix an active zero-reach distribution block.
+1. Check metadata, indexing, and test manual external distribution or search-targeted titles on 1–2 uploads to force initial algorithmic indexing.

@@ -1,14 +1,15 @@
-# CEO memo: 2026-11-25
+# CEO memo: 2026-12-05
 
-We have published 8 videos across both platforms, but all metrics currently register zero views, likes, and comments. This strongly indicates a technical tracking failure, API misconfiguration, or visibility issue (such as unlisted or private uploads) rather than a pure content failure. On the content front, spreading 8 videos across 8 distinct tools without repetition has prevented us from finding any clear algorithmic baseline. This week, we must first verify our video upload visibility and analytics pipeline to ensure we are actually capturing real audience data. Second, we will cluster content around a single high-demand tool—Notion AI—to test repeated formats and establish reliable benchmarks. We are preserving our free-tier AI budget and making zero specialist hires until the analytics pipeline is confirmed operational.
+We are facing a complete distribution blackout across all 9 published videos, with zero impressions, views, or engagement across the board. Creative adjustments, hook iterations, and format tweaks are entirely futile until this technical distribution bottleneck is resolved. The Growth Analyst rightly notes that this points to an operational or platform configuration failure—such as unlisted uploads, privacy restrictions, brand-new account sandbox locks, or missing algorithmic indexing. Our immediate, singular focus this week is diagnosing and fixing channel visibility and indexing on YouTube Shorts and Instagram Reels. We will freeze creative A/B testing and avoid adding payroll overhead until the plumbing works. Once organic impressions register, we can resume content-level optimization.
 
 ## Priorities
-1. Audit YouTube Shorts and Instagram upload settings, visibility status (Public vs Unlisted/Private), and analytics API data ingestion.
-1. Produce a 3-part clustered series focused entirely on Notion AI to create baseline comparison data.
-1. Validate CTA click-through tracking for the free guide and newsletter in video descriptions and pinned comments.
+1. Audit technical platform setup, API upload visibility (public vs. unlisted/private), and account indexing status on both YouTube and Instagram.
+1. Verify publisher pipeline metadata, tags, and search-friendly descriptions to ensure platforms can index our content in search and Shorts feeds.
+1. Establish baseline distribution by manually verifying and monitoring the next batch of uploads for non-zero impression counts.
 
 ## Team changes
 - none
 
 ## Engineering requests (for the Autopilot Engineer)
-- [ ] Investigate YouTube Data API and Instagram Graph API integrations to fix zero-metric reporting and confirm video privacy status is set to Public upon publishing.
+- [ ] Audit the automated Publisher service to verify that videos uploaded to YouTube and Instagram are explicitly set to public status, flagged with correct category IDs, and not restricted by copyright/content check warnings or default private/unlisted flags.
+- [ ] Add automated logging of initial post-upload health metrics (e.g., API verification of upload status, platform video URLs, and 24-hour impression checks) to the weekly performance report.

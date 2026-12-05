@@ -1444,6 +1444,214 @@
    "youtube": "6b0730b803e79bc5c6f88e08"
   },
   "auto_published": false,
-  "video_url": "https://ramaniharsh06-crypto.github.io/toolhourai-autopilot/v/2026-11-25-elevenlabs-instant-realistic-voiceovers-.mp4"
+  "video_url": "https://ramaniharsh06-crypto.github.io/toolhourai-autopilot/v/2026-11-25-elevenlabs-instant-realistic-voiceovers-.mp4",
+  "status": {
+   "instagram": "draft",
+   "youtube": "draft"
+  },
+  "metrics": {
+   "youtube": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   }
+  },
+  "score": 0.0
+ },
+ {
+  "pillar": "Before / after",
+  "tool_name": "Tome",
+  "tool_url": "https://tome.app",
+  "topic": "Turn invoice disputes into approved payments",
+  "hook_style": "before-after",
+  "format": "Before / after transformation of a real piece of work",
+  "scenes": [
+   {
+    "kind": "hook",
+    "headline": "Stop arguing over unpaid invoices",
+    "sub": "Clients hate reading confusing emails",
+    "voice": "Wait! Stop sending angry emails when a client refuses to pay.",
+    "visual": {
+     "type": "email",
+     "data": {
+      "to": "you@studio.com",
+      "subject": "Invoice #402 dispute",
+      "body": "We are pausing this payment. It is not clear what was actually delivered.",
+      "ai_written": false
+     }
+    },
+    "attention": {
+     "emphasis": [
+      "Wait",
+      "Stop",
+      "refuses"
+     ],
+     "mascot": "wow"
+    }
+   },
+   {
+    "kind": "tool",
+    "headline": "Meet Tome",
+    "sub": "Interactive project review pages",
+    "voice": "Pull up Tome instead.",
+    "visual": null,
+    "attention": {
+     "emphasis": [
+      "Tome",
+      "instead"
+     ],
+     "mascot": "happy"
+    }
+   },
+   {
+    "kind": "step",
+    "number": 1,
+    "headline": "Paste your project scope",
+    "body": "Drop your original agreement and completed deliverables right into the prompt.",
+    "voice": "Paste in your original agreement and completed deliverables.",
+    "visual": {
+     "type": "chat",
+     "data": {
+      "app": "Tome",
+      "user": "Turn this project scope and completed deliverable list into a visual client sign-off page.",
+      "ai": "Building your interactive client sign-off deck with milestone timelines and asset links..."
+     }
+    },
+    "attention": {
+     "emphasis": [
+      "Paste",
+      "deliverables"
+     ],
+     "mascot": "wow"
+    }
+   },
+   {
+    "kind": "step",
+    "number": 2,
+    "headline": "Generate a visual breakdown",
+    "body": "Tome organizes milestones and proof into a clean visual page.",
+    "voice": "In seconds, it builds a stunning interactive page proving every single milestone.",
+    "visual": {
+     "type": "slides",
+     "data": {
+      "title": "Website Redesign: Final Sign-off",
+      "bullets": [
+       "Milestone 1: Wireframes approved on Oct 4",
+       "Milestone 2: 12 responsive pages launched",
+       "Milestone 3: Analytics and forms fully tested"
+      ]
+     }
+    },
+    "attention": {
+     "emphasis": [
+      "seconds",
+      "stunning",
+      "proving"
+     ],
+     "mascot": "wow"
+    }
+   },
+   {
+    "kind": "result",
+    "headline": "Payment sent without debate",
+    "body": "Clarity removes friction so clients approve invoices instantly.",
+    "voice": "Zero friction, zero drama. The client sees the proof and hits approve.",
+    "visual": {
+     "type": "email",
+     "data": {
+      "to": "you@studio.com",
+      "subject": "Re: Invoice #402 dispute",
+      "body": "Thanks for clarifying this clearly. Payment for invoice #402 has just been released.",
+      "ai_written": false
+     }
+    },
+    "attention": {
+     "emphasis": [
+      "Zero",
+      "drama",
+      "approve"
+     ],
+     "mascot": "happy"
+    }
+   },
+   {
+    "kind": "cta",
+    "voice": "Follow Tool Hour AI for one game-changing shortcut every single day.",
+    "attention": {
+     "emphasis": [
+      "Follow",
+      "every day"
+     ],
+     "mascot": "happy"
+    }
+   }
+  ],
+  "caption": "Nothing drains energy faster than an unpaid invoice dispute.\n\nMost clients do not refuse to pay out of malice. They hesitate because raw project scopes are confusing to digest in an email.\n\nTome turns your raw notes and delivered files into an interactive presentation that makes every milestone obvious.\n\nClarity gets invoices paid faster.\n\nHave you ever had a client delay payment over deliverables?\n\nGrab our free guide in bio for 20 quick AI workflows for your business.",
+  "youtube_title": "Fix Unpaid Invoices Fast With AI",
+  "hashtags": [
+   "#smallbusinessowner",
+   "#freelancetips",
+   "#aitools",
+   "#productivitytools",
+   "#invoicing"
+  ],
+  "editor": {
+   "scores": {
+    "hook": 8,
+    "pacing": 7,
+    "payoff": 8,
+    "emotion": 7,
+    "clarity": 9
+   },
+   "note": "Tightened voice pacing by removing filler, replacing awkward stage directions with energetic delivery, and amplifying the relief and contrast in the payoff while keeping total word count at 65 words."
+  },
+  "attention_plan": {
+   "retention_score": 94,
+   "biggest_risk": "Scene 2 (tool intro) risks a drop-off due to low visual friction; tightened the voice delivery and paired it with high-contrast text pop and instant visual transition into Step 1 to sustain momentum."
+  },
+  "fact_check": {
+   "verdict": "unverified",
+   "problems": [
+    "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and "
+   ]
+  },
+  "mode": "exploit",
+  "settings": {
+   "voice": "Puck",
+   "music_bpm": 116,
+   "length": "short"
+  },
+  "experiment": null,
+  "concept": {
+   "format": "Before / after transformation of a real piece of work",
+   "story": "You open a nasty 3-paragraph email from an angry client refusing to pay over vague deliverables. Dropping the raw email and original scope into Tome generates an interactive, itemized completion microsite in 30 seconds that proves every milestone was hit. The client replies apologizing and sends payment immediately.",
+   "emotion": "Relief",
+   "total": 41
+  },
+  "created": "2026-12-05T17:23:36.441747Z",
+  "final_caption": "Nothing drains energy faster than an unpaid invoice dispute.\n\nMost clients do not refuse to pay out of malice. They hesitate because raw project scopes are confusing to digest in an email.\n\nTome turns your raw notes and delivered files into an interactive presentation that makes every milestone obvious.\n\nClarity gets invoices paid faster.\n\nHave you ever had a client delay payment over deliverables?\n\nGrab our free guide in bio for 20 quick AI workflows for your business.\n\n\ud83c\udf81 Free guide: link in bio\nAI voiceover \u00b7 not sponsored\n\n#aitools #smallbusiness #productivity #toolhourai #smallbusinessowner",
+  "sound_check": {
+   "verdict": "pass",
+   "scores": {
+    "voice_clarity": 10,
+    "script_match": 10,
+    "noise": 10,
+    "music_balance": 10,
+    "transitions": 10,
+    "energy": 10
+   },
+   "problems": [],
+   "heard": "Wait! Stop sending angry emails when a client refuses to pay. Pull up Tome instead. Paste in your original agreement and completed deliverables. In seconds, it builds a stunning interactive page proving every single milestone. Zero friction, zero drama. The client sees the proof and hits approve. Follow Tool Hour AI for one game-changing shortcut every single day."
+  },
+  "id": "2026-12-05-tome-turn-invoice-disputes-into-approved",
+  "seconds": 32.4,
+  "file": "v/2026-12-05-tome-turn-invoice-disputes-into-approved.mp4",
+  "buffer_posts": {
+   "instagram": "6b144a9c917a597feb401485",
+   "youtube": "6b144a9db4760ec00efca8e6"
+  },
+  "auto_published": false,
+  "video_url": "https://ramaniharsh06-crypto.github.io/toolhourai-autopilot/v/2026-12-05-tome-turn-invoice-disputes-into-approved.mp4"
  }
 ]

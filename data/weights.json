@@ -6,7 +6,7 @@
    "score": 0.0
   },
   "Tool in 30s": {
-   "n": 1,
+   "n": 2,
    "sum": 0.0,
    "score": 0.0
   },
@@ -71,6 +71,11 @@
    "n": 1,
    "sum": 0.0,
    "score": 0.0
+  },
+  "ElevenLabs": {
+   "n": 1,
+   "sum": 0.0,
+   "score": 0.0
   }
  },
  "hooks": {
@@ -80,7 +85,7 @@
    "score": 0.0
   },
   "stop-doing": {
-   "n": 2,
+   "n": 3,
    "sum": 0.0,
    "score": 0.0
   },
@@ -97,7 +102,7 @@
    "score": 0.0
   },
   "Tool vs the old way: side-by-side, the old way loses hilario": {
-   "n": 1,
+   "n": 2,
    "sum": 0.0,
    "score": 0.0
   },
@@ -129,7 +134,7 @@
  },
  "experiments": {
   "voice=Puck": {
-   "n": 7,
+   "n": 8,
    "sum": 0.0,
    "score": 0.0
   },
@@ -139,12 +144,12 @@
    "score": 0.0
   },
   "length=short": {
-   "n": 3,
+   "n": 4,
    "sum": 0.0,
    "score": 0.0
   },
   "music_bpm=124": {
-   "n": 1,
+   "n": 2,
    "sum": 0.0,
    "score": 0.0
   },
