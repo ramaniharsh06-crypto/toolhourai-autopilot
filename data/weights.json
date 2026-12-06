@@ -11,7 +11,7 @@
    "score": 0.0
   },
   "Before / after": {
-   "n": 1,
+   "n": 2,
    "sum": 0.0,
    "score": 0.0
   },
@@ -76,11 +76,16 @@
    "n": 1,
    "sum": 0.0,
    "score": 0.0
+  },
+  "Tome": {
+   "n": 1,
+   "sum": 0.0,
+   "score": 0.0
   }
  },
  "hooks": {
   "before-after": {
-   "n": 5,
+   "n": 6,
    "sum": 0.0,
    "score": 0.0
   },
@@ -97,7 +102,7 @@
  },
  "formats": {
   "Before / after transformation of a real piece of work": {
-   "n": 2,
+   "n": 3,
    "sum": 0.0,
    "score": 0.0
   },
@@ -134,17 +139,17 @@
  },
  "experiments": {
   "voice=Puck": {
-   "n": 8,
+   "n": 9,
    "sum": 0.0,
    "score": 0.0
   },
   "music_bpm=116": {
-   "n": 6,
+   "n": 7,
    "sum": 0.0,
    "score": 0.0
   },
   "length=short": {
-   "n": 4,
+   "n": 5,
    "sum": 0.0,
    "score": 0.0
   },

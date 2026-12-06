@@ -1,6 +1,6 @@
-# Tool Hour AI autopilot report — 2026-12-05
+# Tool Hour AI autopilot report — 2026-12-06
 
-Videos made: **9** · with stats: **9**
+Videos made: **10** · with stats: **10**
 
 ## Top videos
 | Score | Pillar | Tool | Topic |
@@ -19,13 +19,13 @@ Videos made: **9** · with stats: **9**
 - **experiments**: voice=Puck (0.0×), music_bpm=116 (0.0×), length=short (0.0×)
 
 ## Growth Analyst
-- Zero distribution across all 9 videos: Every single video generated exactly 0 views, 0 reactions, 0 comments, and an engagement rate of 0.
-- Sample size is extremely small (total N=9), making statistical comparison across any variable impossible at this stage.
-- No performance differentiation by hook or format: All tested hooks (before-after N=5, stop-doing N=3, myth N=1) and 7 distinct formats remain completely unvalidated.
-- No audience baseline established for any featured software tool; all 9 tools (Notion AI, Descript, Gamma, etc.) sit at an identical score of 0.0.
-- Production experiments (Puck voice N=8, 116 BPM music N=6, varying lengths) yielded zero algorithmic impressions, indicating an operational or distribution failure rather than creative failure.
+- Every single video in this 10-post dataset currently records zero views, reactions, comments, and engagement score, indicating either an analytics tracking failure or a complete lack of initial distribution.
+- The dataset represents an extremely small sample of only 10 total videos, which is statistically insufficient to evaluate audience preferences or topic viability.
+- Hook testing has leaned heavily toward the 'before-after' style (6 out of 10 videos), but zero engagement data prevents determining whether it outperforms 'stop-doing' or 'myth' hooks.
+- Tool coverage is fragmented across 10 different tools with only 1 video per tool, meaning there is zero comparative data on software appeal.
+- A/B experiment data is too uniform to assess impact, with 9 of 10 videos using the 'Puck' voice and 7 of 10 set to 116 BPM music without any baseline views.
 
 **Next moves:**
-1. Audit technical channel setup and upload status on YouTube to verify whether videos are public, unlisted, restricted, or shadowbanned.
-1. Halt creative A/B testing until at least one video receives impressions, as creative variation cannot fix an active zero-reach distribution block.
-1. Check metadata, indexing, and test manual external distribution or search-targeted titles on 1–2 uploads to force initial algorithmic indexing.
+1. Audit the YouTube API connection, publication privacy settings, and analytics pipeline immediately to confirm whether these videos are truly receiving zero impressions or if data sync is broken.
+1. Verify video distribution basics directly in YouTube Studio to see if shorts are being indexed and pushed to the Shorts feed.
+1. Pause format and variable testing until engagement data successfully populates, then establish a baseline distribution volume before drawing content conclusions.

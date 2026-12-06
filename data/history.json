@@ -1652,6 +1652,209 @@
    "youtube": "6b144a9db4760ec00efca8e6"
   },
   "auto_published": false,
-  "video_url": "https://ramaniharsh06-crypto.github.io/toolhourai-autopilot/v/2026-12-05-tome-turn-invoice-disputes-into-approved.mp4"
+  "video_url": "https://ramaniharsh06-crypto.github.io/toolhourai-autopilot/v/2026-12-05-tome-turn-invoice-disputes-into-approved.mp4",
+  "status": {
+   "instagram": "draft",
+   "youtube": "draft"
+  },
+  "metrics": {
+   "youtube": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   }
+  },
+  "score": 0.0
+ },
+ {
+  "pillar": "Steal this prompt",
+  "tool_name": "Perplexity AI",
+  "tool_url": "https://www.perplexity.ai",
+  "topic": "Analyze competitor weak spots with one prompt",
+  "hook_style": "curiosity",
+  "format": "One prompt challenge: a single copy-paste prompt that does the job",
+  "scenes": [
+   {
+    "kind": "hook",
+    "headline": "Spy On Rivals Legally",
+    "sub": "Find competitor flaws in seconds",
+    "voice": "Stop wasting hours researching competitors manually. Steal this prompt instead.",
+    "visual": {
+     "type": "stat",
+     "data": {
+      "title": "Competitor Research",
+      "before_label": "Manual search",
+      "before": "4 hours",
+      "after_label": "One prompt",
+      "after": "30 sec"
+     }
+    },
+    "attention": {
+     "emphasis": [
+      "Stop",
+      "Steal"
+     ],
+     "mascot": "wow"
+    }
+   },
+   {
+    "kind": "tool",
+    "headline": "Perplexity AI",
+    "sub": "Real-time web research engine",
+    "voice": "Head over to Perplexity AI, completely free.",
+    "attention": {
+     "emphasis": [
+      "completely",
+      "free"
+     ],
+     "mascot": "happy"
+    }
+   },
+   {
+    "kind": "step",
+    "number": 1,
+    "headline": "Paste The Audit Prompt",
+    "sub": "Ask for complaints and pain points",
+    "voice": "Drop in this exact prompt to uncover every rival complaint.",
+    "attention": {
+     "emphasis": [
+      "Drop",
+      "complaints"
+     ],
+     "mascot": "wow"
+    }
+   },
+   {
+    "kind": "step",
+    "number": 2,
+    "headline": "Review Verified Sources",
+    "sub": "Direct quotes from public reviews",
+    "voice": "Seconds later, it pulls direct proof from real public reviews.",
+    "visual": {
+     "type": "search",
+     "data": {
+      "app": "Perplexity AI",
+      "query": "Downtown bakery customer complaints reviews",
+      "results": [
+       {
+        "title": "Local Review Forum",
+        "snippet": "Waited 40 minutes past pickup time for a pre-ordered birthday cake."
+       },
+       {
+        "title": "Community Yelp Thread",
+        "snippet": "Great flavor but custom orders are repeatedly delayed on Saturdays."
+       }
+      ]
+     }
+    },
+    "attention": {
+     "emphasis": [
+      "Seconds",
+      "real"
+     ],
+     "mascot": "wow"
+    }
+   },
+   {
+    "kind": "result",
+    "headline": "Launch Better Offers Today",
+    "sub": "Turn their flaws into your advantage",
+    "voice": "Turn their exact flaws into killer offers that win customers.",
+    "visual": {
+     "type": "social",
+     "data": {
+      "account": "Downtown Treats",
+      "caption": "Tired of delayed cake pickups? We guarantee ready-on-time custom orders every weekend.",
+      "likes": "142",
+      "comments": "19"
+     }
+    },
+    "attention": {
+     "emphasis": [
+      "weaknesses",
+      "win"
+     ],
+     "mascot": "happy"
+    }
+   },
+   {
+    "kind": "cta",
+    "voice": "Follow Tool Hour AI for daily AI shortcuts.",
+    "attention": {
+     "emphasis": [
+      "Follow",
+      "shortcuts"
+     ],
+     "mascot": "happy"
+    }
+   }
+  ],
+  "caption": "Stop spending your entire weekend digging through rival reviews manually.\n\nDrop this prompt into Perplexity to pull real, cited weaknesses from public customer feedback in seconds.\n\nUse those exact pain points to fix gaps in your own offer and stand out effortlessly.\n\nGrab our free starter guide in the bio to copy the full prompt library today.\n\nWhat is the biggest complaint you hear in your industry?",
+  "youtube_title": "Steal This Prompt to Find Competitor Flaws",
+  "hashtags": [
+   "#perplexityai",
+   "#smallbusinesstips",
+   "#competitoranalysis",
+   "#prompts",
+   "#aitools"
+  ],
+  "editor": {
+   "scores": {
+    "hook": 7,
+    "pacing": 7,
+    "payoff": 6,
+    "emotion": 6,
+    "clarity": 8
+   },
+   "note": "Replaced the generic hook voice and headline with a punchy problem-solution contrast. Streamlined the step voices to maintain forward momentum without dead words, and energized the payoff line to highlight the strategic competitive edge. Total spoken word count tuned to 62 words."
+  },
+  "attention_plan": {
+   "retention_score": 94,
+   "biggest_risk": "Scene 3 risks a drop-off during prompt setup; fixed by punching the voice line to 'uncover every rival complaint' and cueing a 'wow' reaction to trigger curiosity for the reveal."
+  },
+  "fact_check": {
+   "verdict": "unverified",
+   "problems": [
+    "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and "
+   ]
+  },
+  "mode": "explore",
+  "settings": {
+   "voice": "Puck",
+   "music_bpm": 116,
+   "length": "short"
+  },
+  "experiment": null,
+  "concept": {
+   "format": "One prompt challenge: a single copy-paste prompt that does the job",
+   "story": "Small business owners burn entire weekends manually digging through rival reviews, pricing, and social complaints. We drop one master prompt into Perplexity that extracts their top three customer pain points and exact weaknesses with verified sources in thirty seconds. You instantly get the exact marketing hook needed to steal their dissatisfied clients tomorrow.",
+   "emotion": "empowerment",
+   "total": 43
+  },
+  "created": "2026-12-06T17:17:10.590021Z",
+  "final_caption": "Stop spending your entire weekend digging through rival reviews manually.\n\nDrop this prompt into Perplexity to pull real, cited weaknesses from public customer feedback in seconds.\n\nUse those exact pain points to fix gaps in your own offer and stand out effortlessly.\n\nGrab our free starter guide in the bio to copy the full prompt library today.\n\nWhat is the biggest complaint you hear in your industry?\n\n\ud83c\udf81 Free guide: link in bio\nAI voiceover \u00b7 not sponsored\n\n#aitools #smallbusiness #productivity #toolhourai #perplexityai",
+  "sound_check": {
+   "verdict": "pass",
+   "scores": {
+    "voice_clarity": 10,
+    "script_match": 10,
+    "noise": 10,
+    "music_balance": 10,
+    "transitions": 10,
+    "energy": 10
+   },
+   "problems": [],
+   "heard": "Stop wasting hours researching competitors manually. Steal this prompt instead. Head over to Perplexity AI, completely free. Drop in this exact prompt to uncover every rival complaint. Seconds later, it pulls direct proof from real public reviews. Turn their exact flaws into killer offers that win customers. Haha, follow Tool Hour AI for daily AI shortcuts."
+  },
+  "id": "2026-12-06-perplexity-ai-analyze-competitor-weak-sp",
+  "seconds": 30.4,
+  "file": "v/2026-12-06-perplexity-ai-analyze-competitor-weak-sp.mp4",
+  "buffer_posts": {
+   "instagram": "6b159a89d2f760b7338aacb8",
+   "youtube": "6b159a89b623788d98c0a966"
+  },
+  "auto_published": false,
+  "video_url": "https://ramaniharsh06-crypto.github.io/toolhourai-autopilot/v/2026-12-06-perplexity-ai-analyze-competitor-weak-sp.mp4"
  }
 ]
