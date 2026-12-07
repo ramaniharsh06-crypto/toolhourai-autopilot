@@ -165,8 +165,13 @@ def main():
                 if as_draft and not CFG["require_approval"]:
                     print(f"governor: saved as DRAFT, not auto-posted ({', '.join(why)})")
                 script["auto_published"] = not as_draft
+                extra = {}
+                if svc == "youtube":
+                    extra = {"status": "public", "categoryId": "28", "madeForKids": False}
+                elif svc == "instagram":
+                    extra = {"status": "public"}
                 p = buffer.create_video_post(chans[svc]["id"], svc, script["final_caption"], url,
-                                             script["youtube_title"], draft=as_draft)
+                                             script["youtube_title"], draft=as_draft, **extra)
                 script["buffer_posts"][svc] = p["id"]
                 print(f"buffer {svc}: {p['status']} {p.get('dueAt')}")
             script["video_url"] = url
