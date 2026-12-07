@@ -1,6 +1,6 @@
-# Tool Hour AI autopilot report — 2026-12-06
+# Tool Hour AI autopilot report — 2026-12-07
 
-Videos made: **10** · with stats: **10**
+Videos made: **11** · with stats: **11**
 
 ## Top videos
 | Score | Pillar | Tool | Topic |
@@ -19,13 +19,13 @@ Videos made: **10** · with stats: **10**
 - **experiments**: voice=Puck (0.0×), music_bpm=116 (0.0×), length=short (0.0×)
 
 ## Growth Analyst
-- Every single video in this 10-post dataset currently records zero views, reactions, comments, and engagement score, indicating either an analytics tracking failure or a complete lack of initial distribution.
-- The dataset represents an extremely small sample of only 10 total videos, which is statistically insufficient to evaluate audience preferences or topic viability.
-- Hook testing has leaned heavily toward the 'before-after' style (6 out of 10 videos), but zero engagement data prevents determining whether it outperforms 'stop-doing' or 'myth' hooks.
-- Tool coverage is fragmented across 10 different tools with only 1 video per tool, meaning there is zero comparative data on software appeal.
-- A/B experiment data is too uniform to assess impact, with 9 of 10 videos using the 'Puck' voice and 7 of 10 set to 116 BPM music without any baseline views.
+- Across all 11 published videos, total views, reactions, and comments are at zero, indicating a complete lack of initial reach or algorithmic distribution on YouTube.
+- Every tracked pillar, tool, and hook style currently has an identical aggregate score of 0.0, offering no data-backed winner among topics or angles.
+- The overall sample size (11 videos) is very small, and per-tool sample sizes (n=1 each) are too small to conclude whether audience interest exists for specific software.
+- The 'before-after' hook style is heavily over-represented with 6 out of 11 videos, yet it generated no measurable traction compared to other tested styles.
+- Production experiments lean heavily on voice 'Puck' (n=10) and 116 BPM music (n=8), but with zero engagement across the board, audio variables show no comparative effect.
 
 **Next moves:**
-1. Audit the YouTube API connection, publication privacy settings, and analytics pipeline immediately to confirm whether these videos are truly receiving zero impressions or if data sync is broken.
-1. Verify video distribution basics directly in YouTube Studio to see if shorts are being indexed and pushed to the Shorts feed.
-1. Pause format and variable testing until engagement data successfully populates, then establish a baseline distribution volume before drawing content conclusions.
+1. Audit publishing settings, channel visibility, and indexing on YouTube to verify whether videos are public and correctly ingested by the platform.
+1. Distribute existing videos manually or across external channels (such as community forums or newsletters) to determine if the issue is creative appeal or pure platform discovery.
+1. Continue testing a wider range of hook styles beyond 'before-after' while maintaining a consistent schedule until non-zero baseline metrics can be gathered.

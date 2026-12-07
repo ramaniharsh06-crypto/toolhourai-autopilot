@@ -1,7 +1,7 @@
 {
  "pillars": {
   "Steal this prompt": {
-   "n": 2,
+   "n": 3,
    "sum": 0.0,
    "score": 0.0
   },
@@ -81,6 +81,11 @@
    "n": 1,
    "sum": 0.0,
    "score": 0.0
+  },
+  "Perplexity AI": {
+   "n": 1,
+   "sum": 0.0,
+   "score": 0.0
   }
  },
  "hooks": {
@@ -95,6 +100,11 @@
    "score": 0.0
   },
   "myth": {
+   "n": 1,
+   "sum": 0.0,
+   "score": 0.0
+  },
+  "curiosity": {
    "n": 1,
    "sum": 0.0,
    "score": 0.0
@@ -135,21 +145,26 @@
    "n": 1,
    "sum": 0.0,
    "score": 0.0
+  },
+  "One prompt challenge: a single copy-paste prompt that does t": {
+   "n": 1,
+   "sum": 0.0,
+   "score": 0.0
   }
  },
  "experiments": {
   "voice=Puck": {
-   "n": 9,
+   "n": 10,
    "sum": 0.0,
    "score": 0.0
   },
   "music_bpm=116": {
-   "n": 7,
+   "n": 8,
    "sum": 0.0,
    "score": 0.0
   },
   "length=short": {
-   "n": 5,
+   "n": 6,
    "sum": 0.0,
    "score": 0.0
   },

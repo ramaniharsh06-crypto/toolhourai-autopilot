@@ -1855,6 +1855,188 @@
    "youtube": "6b159a89b623788d98c0a966"
   },
   "auto_published": false,
-  "video_url": "https://ramaniharsh06-crypto.github.io/toolhourai-autopilot/v/2026-12-06-perplexity-ai-analyze-competitor-weak-sp.mp4"
+  "video_url": "https://ramaniharsh06-crypto.github.io/toolhourai-autopilot/v/2026-12-06-perplexity-ai-analyze-competitor-weak-sp.mp4",
+  "status": {
+   "instagram": "draft",
+   "youtube": "draft"
+  },
+  "metrics": {
+   "youtube": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   }
+  },
+  "score": 0.0
+ },
+ {
+  "pillar": "Honest review",
+  "tool_name": "NotebookLM",
+  "tool_url": "https://notebooklm.google.com",
+  "topic": "Audit vendor contracts instantly for free",
+  "hook_style": "curiosity",
+  "format": "Hidden feature most people never find",
+  "scenes": [
+   {
+    "kind": "hook",
+    "headline": "Never sign vendor contracts blindly",
+    "sub": "Hidden traps hide in fine print",
+    "voice": "Stop skimming vendor contracts blindly. You are missing massive traps.",
+    "visual": {
+     "type": "document",
+     "data": {
+      "title": "Vendor_Agreement_Draft.pdf",
+      "paragraphs": [
+       "Section 9.4: Agreement auto-renews for 24 months unless cancelled 90 days prior.",
+       "Section 12.1: Client assumes sole liability for all platform downtime and data loss."
+      ]
+     }
+    },
+    "attention": {
+     "emphasis": [
+      "Stop",
+      "massive traps"
+     ],
+     "mascot": "wow"
+    }
+   },
+   {
+    "kind": "tool",
+    "headline": "Meet Google NotebookLM",
+    "sub": "Free source grounded AI tool",
+    "voice": "Google NotebookLM has a hidden superpower that completely destroys legal fine print.",
+    "attention": {
+     "emphasis": [
+      "NotebookLM",
+      "destroys"
+     ],
+     "mascot": "wow"
+    }
+   },
+   {
+    "kind": "step",
+    "number": 1,
+    "headline": "Upload the PDF document",
+    "sub": "Pins answers strictly to source",
+    "voice": "Upload the PDF. It locks every single answer directly to your file.",
+    "attention": {
+     "emphasis": [
+      "Upload",
+      "locks"
+     ],
+     "mascot": "happy"
+    }
+   },
+   {
+    "kind": "step",
+    "number": 2,
+    "headline": "Extract risky renewal clauses",
+    "sub": "Pins exact clause references",
+    "voice": "Ask it to flag predatory traps. Boom, it catches the sneaky renewal clause instantly.",
+    "attention": {
+     "emphasis": [
+      "predatory traps",
+      "instantly"
+     ],
+     "mascot": "wow"
+    }
+   },
+   {
+    "kind": "result",
+    "headline": "Full legal audit in seconds",
+    "sub": "Always verify serious terms manually",
+    "voice": "From forty-five minutes of painful reading down to ten seconds of pure clarity.",
+    "attention": {
+     "emphasis": [
+      "forty-five minutes",
+      "ten seconds"
+     ],
+     "mascot": "happy"
+    }
+   },
+   {
+    "kind": "cta",
+    "voice": "Follow Tool Hour AI for one game-changing shortcut every single day.",
+    "attention": {
+     "emphasis": [
+      "Follow",
+      "every single day"
+     ],
+     "mascot": "happy"
+    }
+   }
+  ],
+  "caption": "Most small business owners sign vendor agreements without spotting the hidden clauses.\n\nNotebookLM is completely free and only reads the file you give it\u2014meaning zero hallucinations or generic internet noise.\n\nDrop in your PDF, ask for liability traps and auto-renewals, and get exact citations in seconds.\n\nWhat is the worst contract clause you ever signed by mistake?\n\nGrab our free beginner AI guide via the link in bio.",
+  "youtube_title": "How to Audit Any Contract in 10 Seconds for Free",
+  "hashtags": [
+   "#NotebookLM",
+   "#SmallBusinessTips",
+   "#AITools",
+   "#LegalTech",
+   "#ProductivityHacks"
+  ],
+  "editor": {
+   "scores": {
+    "hook": 7,
+    "pacing": 8,
+    "payoff": 7,
+    "emotion": 6,
+    "clarity": 9
+   },
+   "note": "Punched up the hook to trigger instant loss aversion, heightened emotional contrast ('painful reading' vs 'pure clarity', 'Boom'), removed the awkward chuckle stage direction, and made the CTA more energetic while keeping visuals identical and word count within 55-75 words (69 words total)."
+  },
+  "attention_plan": {
+   "retention_score": 94,
+   "biggest_risk": "Scene 3 (Upload step) risks feeling like a standard boring tutorial; mitigated by punching the voiceover with immediate cause-and-effect ('locks every single answer') and keeping pacing under 2 seconds."
+  },
+  "fact_check": {
+   "verdict": "unverified",
+   "problems": [
+    "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and "
+   ]
+  },
+  "mode": "explore",
+  "settings": {
+   "voice": "Puck",
+   "music_bpm": 116,
+   "length": "normal"
+  },
+  "experiment": {
+   "dim": "length",
+   "value": "normal"
+  },
+  "concept": {
+   "format": "Hidden feature most people never find",
+   "story": "Small business owners waste hundreds having lawyers review standard vendor agreements. We flip on the hidden 'File Analysis' mode with Web Search disabled to redline liability clauses against state laws instantly. You catch a sneaky auto-renewal trap in under ten seconds for free.",
+   "emotion": "Surprise",
+   "total": 42
+  },
+  "created": "2026-12-07T22:03:49.464772Z",
+  "final_caption": "Most small business owners sign vendor agreements without spotting the hidden clauses.\n\nNotebookLM is completely free and only reads the file you give it\u2014meaning zero hallucinations or generic internet noise.\n\nDrop in your PDF, ask for liability traps and auto-renewals, and get exact citations in seconds.\n\nWhat is the worst contract clause you ever signed by mistake?\n\nGrab our free beginner AI guide via the link in bio.\n\n\ud83c\udf81 Free guide: link in bio\nAI voiceover \u00b7 not sponsored\n\n#aitools #smallbusiness #productivity #toolhourai #NotebookLM",
+  "sound_check": {
+   "verdict": "fix",
+   "scores": {
+    "voice_clarity": 8,
+    "script_match": 7,
+    "noise": 8,
+    "music_balance": 9,
+    "transitions": 8,
+    "energy": 9
+   },
+   "problems": [
+    "00:12 - 00:14: Voice actor includes stray/hallucinated words ('It's... ooh, ooh') right before 'upload the PDF'."
+   ],
+   "heard": "Stop skimming vendor contracts blindly. You are missing massive traps. Google NotebookLM has a hidden superpower that completely destroys legal fine print. It's... ooh, ooh, upload the PDF. It locks every single answer directly to your file. Ask it to flag predatory traps. Boom, it catches the sneaky renewal clause instantly. From forty-five minutes of painful reading down to ten seconds of pure c"
+  },
+  "id": "2026-12-07-notebooklm-audit-vendor-contracts-instan",
+  "seconds": 39.0,
+  "file": "v/2026-12-07-notebooklm-audit-vendor-contracts-instan.mp4",
+  "buffer_posts": {
+   "instagram": "6b172f2164deba6e977e87cf",
+   "youtube": "6b172f21b891c1713a7bc63f"
+  },
+  "auto_published": false,
+  "video_url": "https://ramaniharsh06-crypto.github.io/toolhourai-autopilot/v/2026-12-07-notebooklm-audit-vendor-contracts-instan.mp4"
  }
 ]
