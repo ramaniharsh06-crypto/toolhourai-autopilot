@@ -1,3 +1,6 @@
+## 2026-12-08 21:00 UTC
+- FIXED and pushed: Remove unsupported 'status' argument when calling buffer.create_video_post
+
 ## 2026-12-07 22:19 UTC
 - CEO request 'Audit the automated Publisher service to verify that videos uploaded to YouTube ': built and pushed
 
