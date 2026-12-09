@@ -1,3 +1,6 @@
+## 2026-12-09 23:46 UTC
+- FIXED and pushed: Fix TypeError by passing youtube_category_id instead of categoryId in buffer.create_video_post call
+
 ## 2026-12-08 21:00 UTC
 - FIXED and pushed: Remove unsupported 'status' argument when calling buffer.create_video_post
 
