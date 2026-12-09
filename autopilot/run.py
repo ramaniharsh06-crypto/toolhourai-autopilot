@@ -167,7 +167,7 @@ def main():
                 script["auto_published"] = not as_draft
                 extra = {}
                 if svc == "youtube":
-                    extra = {"categoryId": "28", "madeForKids": False}
+                    extra = {"youtube_category_id": "28", "madeForKids": False}
                 p = buffer.create_video_post(chans[svc]["id"], svc, script["final_caption"], url,
                                              script["youtube_title"], draft=as_draft, **extra)
                 script["buffer_posts"][svc] = p["id"]
