@@ -1,3 +1,6 @@
+## 2026-12-11 01:52 UTC
+- FIXED and pushed: Remove unsupported youtube_category_id argument when calling buffer.create_video_post
+
 ## 2026-12-10 02:50 UTC
 - could not fix automatically: patch failed tests: compile error in autopilot/render.py: Sorry: IndentationError: unexpected indent (render.py, line 272)
 
