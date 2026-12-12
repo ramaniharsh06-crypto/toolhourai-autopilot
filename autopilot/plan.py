@@ -135,7 +135,7 @@ ENERGY (write like the world's best salesman pitching to one person, this is wha
 - Headlines are bold statements in plain words. NO emoji anywhere.
 
 HARD RULES:
-- Be factually safe: only describe stable, well-known features. NO prices, NO exact plan limits, NO income claims, NO made-up statistics.
+- Be factually safe: only describe stable, well-known features. NO prices or money amounts (NEVER use $, ₹, €, £ or currency numbers in voice, text, or visual examples), NO exact plan limits, NO income claims, NO made-up statistics.
 - Say "free plan" only if the tool is widely known to have one; otherwise say "try it".
 - One practical tip the viewer can do today, in plain English. No jargon.
 - Voice lines must be short spoken sentences. Total spoken words {CURRENT_LEN[0]}-{CURRENT_LEN[1]} (the video must be {CURRENT_LEN[2]}).
