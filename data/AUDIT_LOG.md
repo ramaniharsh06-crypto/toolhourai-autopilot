@@ -1,3 +1,6 @@
+## 2026-12-12 01:40 UTC
+- FIXED and pushed: Instruct Gemini in the script prompt to never use currency symbols or money amounts
+
 ## 2026-12-11 01:52 UTC
 - FIXED and pushed: Remove unsupported youtube_category_id argument when calling buffer.create_video_post
 
