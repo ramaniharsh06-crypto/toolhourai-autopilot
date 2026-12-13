@@ -1,3 +1,6 @@
+## 2026-12-13 00:17 UTC
+- FIXED and pushed: Remove madeForKids keyword argument when calling buffer.create_video_post
+
 ## 2026-12-12 01:40 UTC
 - FIXED and pushed: Instruct Gemini in the script prompt to never use currency symbols or money amounts
 
