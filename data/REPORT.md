@@ -1,6 +1,6 @@
-# Tool Hour AI autopilot report — 2026-12-07
+# Tool Hour AI autopilot report — 2026-12-13
 
-Videos made: **11** · with stats: **11**
+Videos made: **12** · with stats: **12**
 
 ## Top videos
 | Score | Pillar | Tool | Topic |
@@ -19,13 +19,13 @@ Videos made: **11** · with stats: **11**
 - **experiments**: voice=Puck (0.0×), music_bpm=116 (0.0×), length=short (0.0×)
 
 ## Growth Analyst
-- Across all 11 published videos, total views, reactions, and comments are at zero, indicating a complete lack of initial reach or algorithmic distribution on YouTube.
-- Every tracked pillar, tool, and hook style currently has an identical aggregate score of 0.0, offering no data-backed winner among topics or angles.
-- The overall sample size (11 videos) is very small, and per-tool sample sizes (n=1 each) are too small to conclude whether audience interest exists for specific software.
-- The 'before-after' hook style is heavily over-represented with 6 out of 11 videos, yet it generated no measurable traction compared to other tested styles.
-- Production experiments lean heavily on voice 'Puck' (n=10) and 116 BPM music (n=8), but with zero engagement across the board, audio variables show no comparative effect.
+- Every video across all 12 entries currently shows 0 views, 0 reactions, 0 comments, and an engagement score of 0.0.
+- Data tracking appears broken or videos are completely failing to index, as zero impressions have been converted into views.
+- With only 12 total posts and 0 recorded interactions, the dataset is far too small and flat to evaluate performance by format, hook, or pillar.
+- Every individual tool tested (from Notion AI to NotebookLM) has a sample size of exactly n=1, preventing any tool-specific performance conclusions.
+- Variations in production experiments (e.g., voice=Puck vs Leda, BPM 116 vs 124) show identical flatline metrics, meaning technical or distribution blockers precede creative impact.
 
 **Next moves:**
-1. Audit publishing settings, channel visibility, and indexing on YouTube to verify whether videos are public and correctly ingested by the platform.
-1. Distribute existing videos manually or across external channels (such as community forums or newsletters) to determine if the issue is creative appeal or pure platform discovery.
-1. Continue testing a wider range of hook styles beyond 'before-after' while maintaining a consistent schedule until non-zero baseline metrics can be gathered.
+1. Verify the YouTube API pipeline and analytics tracking to ensure external performance metrics are actually being fetched and stored.
+1. Confirm video visibility settings directly on the YouTube channel to verify that uploads are set to Public and not Private or Unlisted.
+1. Pause production testing across new formats and hooks until at least one video verifies inbound impressions and non-zero tracking data.

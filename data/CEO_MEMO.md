@@ -1,15 +1,15 @@
-# CEO memo: 2026-12-05
+# CEO memo: 2026-12-13
 
-We are facing a complete distribution blackout across all 9 published videos, with zero impressions, views, or engagement across the board. Creative adjustments, hook iterations, and format tweaks are entirely futile until this technical distribution bottleneck is resolved. The Growth Analyst rightly notes that this points to an operational or platform configuration failure—such as unlisted uploads, privacy restrictions, brand-new account sandbox locks, or missing algorithmic indexing. Our immediate, singular focus this week is diagnosing and fixing channel visibility and indexing on YouTube Shorts and Instagram Reels. We will freeze creative A/B testing and avoid adding payroll overhead until the plumbing works. Once organic impressions register, we can resume content-level optimization.
+We are facing a complete analytics blackout or distribution failure across all 12 published videos, with every single post registering exactly 0 views, 0 engagement, and a 0.0 score. Creative optimization, format testing, and script adjustments are currently meaningless because we have no functional feedback loop. The priority right now is purely operational: resolving the tracking pipeline and confirming video distribution status. We will not hire any specialists or spend additional AI tokens on creative advice until we establish baseline data flow. This week's focus is troubleshooting the API ingestion, verifying channel visibility, and ensuring our foundational pipeline actually connects to live audience metrics. Once we confirm non-zero impressions, we can resume content experimentation.
 
 ## Priorities
-1. Audit technical platform setup, API upload visibility (public vs. unlisted/private), and account indexing status on both YouTube and Instagram.
-1. Verify publisher pipeline metadata, tags, and search-friendly descriptions to ensure platforms can index our content in search and Shorts feeds.
-1. Establish baseline distribution by manually verifying and monitoring the next batch of uploads for non-zero impression counts.
+1. Verify YouTube and Instagram video visibility settings to ensure uploads are live and public rather than unlisted or private.
+1. Debug the metrics fetching pipeline to ensure view counts, reactions, and retention data are correctly ingested from platform APIs.
+1. Maintain conservative, core-tool production runs without expanding experimental complexity until tracking is restored.
 
 ## Team changes
 - none
 
 ## Engineering requests (for the Autopilot Engineer)
-- [x] Audit the automated Publisher service to verify that videos uploaded to YouTube and Instagram are explicitly set to public status, flagged with correct category IDs, and not restricted by copyright/content check warnings or default private/unlisted flags. (built by Auditor)
-- [ ] Add automated logging of initial post-upload health metrics (e.g., API verification of upload status, platform video URLs, and 24-hour impression checks) to the weekly performance report.
+- [ ] Audit and fix the analytics scraper/API pipeline to ensure external views, likes, and engagement metrics are properly fetched and saved to video records instead of defaulting to 0.0.
+- [ ] Add an automated health check during publishing to verify that uploaded YouTube Shorts and Instagram Reels have public visibility status and valid platform URLs.

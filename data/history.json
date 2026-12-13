@@ -2037,6 +2037,233 @@
    "youtube": "6b172f21b891c1713a7bc63f"
   },
   "auto_published": false,
-  "video_url": "https://ramaniharsh06-crypto.github.io/toolhourai-autopilot/v/2026-12-07-notebooklm-audit-vendor-contracts-instan.mp4"
+  "video_url": "https://ramaniharsh06-crypto.github.io/toolhourai-autopilot/v/2026-12-07-notebooklm-audit-vendor-contracts-instan.mp4",
+  "status": {
+   "instagram": "draft",
+   "youtube": "draft"
+  },
+  "metrics": {
+   "youtube": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   }
+  },
+  "score": 0.0
+ },
+ {
+  "pillar": "Stack tour",
+  "tool_name": "v0 by Vercel",
+  "tool_url": "https://v0.dev",
+  "topic": "Building a client booking portal UI instantly",
+  "hook_style": "before-after",
+  "format": "Tool vs the old way: side-by-side, the old way loses hilariously",
+  "scenes": [
+   {
+    "kind": "hook",
+    "headline": "Build Client Portals 100x Faster",
+    "sub": "Stop wrestling broken website plugins",
+    "voice": "Stop wasting four days building one client booking portal.",
+    "visual": {
+     "type": "stat",
+     "data": {
+      "title": "Portal Setup Time",
+      "before_label": "Old Way (Plugins)",
+      "before": "4 days",
+      "after_label": "With v0",
+      "after": "2 minutes"
+     }
+    },
+    "attention": {
+     "emphasis": [
+      "Stop",
+      "four days"
+     ],
+     "mascot": "wow"
+    }
+   },
+   {
+    "kind": "tool",
+    "headline": "Meet v0 by Vercel",
+    "sub": "Turn plain English into clean interfaces",
+    "voice": "The old way is pure misery: broken plugins and endless CSS headaches.",
+    "attention": {
+     "emphasis": [
+      "pure misery",
+      "broken"
+     ],
+     "mascot": "wow"
+    }
+   },
+   {
+    "kind": "step",
+    "number": 1,
+    "headline": "Type your interface description",
+    "body": "Describe the booking screen in simple sentences without code.",
+    "voice": "Instead, open v0 and describe your dream layout in plain English.",
+    "visual": {
+     "type": "chat",
+     "data": {
+      "app": "v0",
+      "user": "Build a clean client booking portal with date picker and service selection",
+      "ai": "Generating interactive booking component with calendar and time slots..."
+     }
+    },
+    "attention": {
+     "emphasis": [
+      "dream layout",
+      "plain English"
+     ],
+     "mascot": "happy"
+    }
+   },
+   {
+    "kind": "step",
+    "number": 2,
+    "headline": "Watch your portal appear instantly",
+    "body": "Get a working calendar and booking card in seconds.",
+    "voice": "Boom. Seconds later, a complete, clickable booking interface drops right in.",
+    "visual": {
+     "type": "calendar",
+     "data": {
+      "events": [
+       {
+        "day": 1,
+        "slot": 2,
+        "title": "Client Consult",
+        "new": true
+       },
+       {
+        "day": 2,
+        "slot": 4,
+        "title": "Strategy Session",
+        "new": true
+       },
+       {
+        "day": 3,
+        "slot": 1,
+        "title": "Project Review",
+        "new": true
+       }
+      ]
+     }
+    },
+    "attention": {
+     "emphasis": [
+      "Boom",
+      "Seconds"
+     ],
+     "mascot": "wow"
+    }
+   },
+   {
+    "kind": "result",
+    "headline": "Interactive UI ready to use",
+    "body": "Copy the interface directly while others debug code.",
+    "voice": "Others are still troubleshooting code while your portal is already live.",
+    "visual": {
+     "type": "checklist",
+     "data": {
+      "title": "Portal Launch Checklist",
+      "items": [
+       "Clean layout generated",
+       "Interactive date picker",
+       "Client confirmation card",
+       "Zero broken plugins"
+      ]
+     }
+    },
+    "attention": {
+     "emphasis": [
+      "troubleshooting",
+      "already live"
+     ],
+     "mascot": "happy"
+    }
+   },
+   {
+    "kind": "cta",
+    "voice": "Follow Tool Hour AI for one game-changing shortcut every single day.",
+    "attention": {
+     "emphasis": [
+      "shortcut",
+      "every day"
+     ],
+     "mascot": "happy"
+    }
+   }
+  ],
+  "caption": "Building a client booking page used to mean fighting broken plugins, messy themes, and endless CSS bugs.\n\nv0 by Vercel changes that completely. You describe the exact screen you want in plain words, and it generates a working, interactive interface right in front of you.\n\nKeep in mind: it builds the front-end layout, so you will still connect your own backend logic later.\n\nGrab our free beginner AI guide via the link in our bio.\n\nWhat website feature do you dread building the most?",
+  "youtube_title": "Building a Client Booking Portal: Old Way vs AI",
+  "hashtags": [
+   "#webdesign",
+   "#smallbusinessowner",
+   "#aitools",
+   "#entrepreneurship",
+   "#v0"
+  ],
+  "editor": {
+   "scores": {
+    "hook": 6,
+    "pacing": 7,
+    "payoff": 7,
+    "emotion": 6,
+    "clarity": 8
+   },
+   "note": "Sharpened hook from passive label to urgent pain point, injected conversational energy into demo steps, and punched up the contrast payoff while maintaining 66 total spoken words."
+  },
+  "attention_plan": {
+   "retention_score": 92,
+   "biggest_risk": "Scene 2 (the problem setup) risks losing momentum after a high-energy hook; punched up with rapid contrast, emotional trigger words ('pure misery', 'broken'), and a shocked 'wow' mascot reaction to bridge directly into the step 1 solution."
+  },
+  "fact_check": {
+   "verdict": "unverified",
+   "problems": [
+    "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and "
+   ]
+  },
+  "mode": "explore",
+  "settings": {
+   "voice": "Puck",
+   "music_bpm": 116,
+   "length": "normal"
+  },
+  "experiment": {
+   "dim": "length",
+   "value": "normal"
+  },
+  "concept": {
+   "format": "Tool vs the old way: side-by-side, the old way loses hilariously",
+   "story": "Left side shows a frantic owner wrestling broken WordPress plugins, CSS bugs, and endless coffee refills. Right side types three plain English sentences into v0 and gets a pristine, interactive booking UI in ten seconds. Left side is still reading plugin reviews while the AI side is taking payments.",
+   "emotion": "smug amusement",
+   "total": 43
+  },
+  "created": "2026-12-13T23:51:22.175343Z",
+  "final_caption": "Building a client booking page used to mean fighting broken plugins, messy themes, and endless CSS bugs.\n\nv0 by Vercel changes that completely. You describe the exact screen you want in plain words, and it generates a working, interactive interface right in front of you.\n\nKeep in mind: it builds the front-end layout, so you will still connect your own backend logic later.\n\nGrab our free beginner AI guide via the link in our bio.\n\nWhat website feature do you dread building the most?\n\n\ud83c\udf81 Free guide: link in bio\nAI voiceover \u00b7 not sponsored\n\n#aitools #smallbusiness #productivity #toolhourai #webdesign",
+  "sound_check": {
+   "verdict": "pass",
+   "scores": {
+    "voice_clarity": 9,
+    "script_match": 9,
+    "noise": 10,
+    "music_balance": 9,
+    "transitions": 9,
+    "energy": 10
+   },
+   "problems": [
+    "00:29: The speaker says 'Tool How AI' instead of 'Tool Hour AI'."
+   ],
+   "heard": "Stop wasting four days building one client booking portal. The old way is pure misery: broken plugins and endless CSS headaches. Instead, open v0 and describe your dream layout in plain English. Boom. Seconds later, a complete, clickable booking interface drops right in. Others are still troubleshooting code while your portal is already live. Follow Tool How AI for one game-changing shortcut every"
+  },
+  "id": "2026-12-13-v0-by-vercel-building-a-client-booking-p",
+  "seconds": 34.4,
+  "file": "v/2026-12-13-v0-by-vercel-building-a-client-booking-p.mp4",
+  "buffer_posts": {
+   "instagram": "6b1f30e5cc218f1d97d63992",
+   "youtube": "6b1f30e5409ff957989e1602"
+  },
+  "auto_published": false,
+  "video_url": "https://ramaniharsh06-crypto.github.io/toolhourai-autopilot/v/2026-12-13-v0-by-vercel-building-a-client-booking-p.mp4"
  }
 ]
