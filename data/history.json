@@ -2264,6 +2264,214 @@
    "youtube": "6b1f30e5409ff957989e1602"
   },
   "auto_published": false,
-  "video_url": "https://ramaniharsh06-crypto.github.io/toolhourai-autopilot/v/2026-12-13-v0-by-vercel-building-a-client-booking-p.mp4"
+  "video_url": "https://ramaniharsh06-crypto.github.io/toolhourai-autopilot/v/2026-12-13-v0-by-vercel-building-a-client-booking-p.mp4",
+  "status": {
+   "instagram": "draft",
+   "youtube": "draft"
+  },
+  "metrics": {
+   "youtube": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   }
+  },
+  "score": 0.0
+ },
+ {
+  "pillar": "Tool in 30s",
+  "tool_name": "Luma Dream Machine",
+  "tool_url": "https://lumalabs.ai/dream-machine",
+  "topic": "Turn flat product photos into cinematic video ads",
+  "hook_style": "before-after",
+  "format": "Before / after transformation of a real piece of work",
+  "scenes": [
+   {
+    "kind": "hook",
+    "headline": "Watch this boring photo become cinema",
+    "sub": "No camera crew needed",
+    "voice": "Stop scrolling. Watch this boring mug become pure cinema.",
+    "visual": {
+     "type": "social",
+     "data": {
+      "device": "phone",
+      "account": "Corner Roasters",
+      "caption": "Ceramic drip mug. Back in stock.",
+      "likes": "12",
+      "comments": "1"
+     }
+    },
+    "attention": {
+     "emphasis": [
+      "Stop",
+      "boring",
+      "cinema"
+     ],
+     "mascot": "wow"
+    }
+   },
+   {
+    "kind": "tool",
+    "headline": "Meet Luma Dream Machine",
+    "sub": "Turn photos into video instantly",
+    "voice": "Meet Luma Dream Machine. It animates literally anything.",
+    "attention": {
+     "emphasis": [
+      "Luma",
+      "anything"
+     ],
+     "mascot": "happy"
+    }
+   },
+   {
+    "kind": "step",
+    "number": 1,
+    "headline": "Upload any still image",
+    "sub": "Drop in a phone photo",
+    "voice": "Step one. Upload any basic phone photo.",
+    "visual": {
+     "type": "chat",
+     "data": {
+      "device": "laptop",
+      "app": "Dream Machine",
+      "user": "Upload: mug_table.jpg",
+      "ai": "Image loaded. Ready to animate."
+     }
+    },
+    "attention": {
+     "emphasis": [
+      "Step one",
+      "phone photo"
+     ],
+     "mascot": "happy"
+    }
+   },
+   {
+    "kind": "step",
+    "number": 2,
+    "headline": "Type a smooth camera motion",
+    "sub": "Direct your shot in seconds",
+    "voice": "Step two. Type your move: cinematic orbit with rising steam.",
+    "visual": {
+     "type": "chat",
+     "data": {
+      "device": "laptop",
+      "app": "Dream Machine",
+      "user": "Cinematic slow camera pan around mug, warm studio light, rising steam",
+      "ai": "Generating realistic motion video..."
+     }
+    },
+    "attention": {
+     "emphasis": [
+      "Step two",
+      "cinematic"
+     ],
+     "mascot": "wow"
+    }
+   },
+   {
+    "kind": "result",
+    "headline": "Studio quality commercial created",
+    "sub": "A sweeping video ad ready",
+    "voice": "Boom! A Hollywood-level commercial ready in two minutes.",
+    "visual": {
+     "type": "stat",
+     "data": {
+      "device": "laptop",
+      "title": "Ad Production Time",
+      "before_label": "Hiring a crew",
+      "before": "3 days",
+      "after_label": "Dream Machine",
+      "after": "2 minutes"
+     }
+    },
+    "attention": {
+     "emphasis": [
+      "Hollywood",
+      "2 minutes"
+     ],
+     "mascot": "wow"
+    }
+   },
+   {
+    "kind": "cta",
+    "voice": "Follow Tool Hour AI for your daily AI shortcut.",
+    "attention": {
+     "emphasis": [
+      "every day"
+     ],
+     "mascot": "happy"
+    }
+   }
+  ],
+  "caption": "You do not need a studio or expensive gear to create high-end video ads for your shop.\n\nDrop any ordinary smartphone snapshot into Luma Dream Machine, ask for a cinematic camera pan, and it animates your still image into a polished product clip.\n\nHonest take: small background details can warp slightly if your prompt is too complex, so keep the movement subtle.\n\nGrab our free starter guide in bio.\n\nWhat product in your store needs a commercial?",
+  "youtube_title": "Turn Product Photos into Video Ads with AI",
+  "hashtags": [
+   "#smallbusinesstips",
+   "#ecommerce",
+   "#videomarketing",
+   "#lumadreammachine",
+   "#aitools"
+  ],
+  "editor": {
+   "scores": {
+    "hook": 8,
+    "pacing": 7,
+    "payoff": 7,
+    "emotion": 6,
+    "clarity": 9
+   },
+   "note": "Tightened voice lines to remove awkward tags like <gasp> and clunky phrasing ('inventory', 'You can try it free'). Added energetic, punchier transitions that boost payoff and emotion while keeping exact visuals and landing at 66 spoken words."
+  },
+  "attention_plan": {
+   "retention_score": 94,
+   "biggest_risk": "Viewers swiping during the upload/prompt tutorial steps (scenes 3-4); fixed by tightening the voiceover into ultra-fast punchy commands and adding high-contrast visual shifts with Tick's reactive expressions."
+  },
+  "fact_check": {
+   "verdict": "unverified",
+   "problems": [
+    "Gemini 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and "
+   ]
+  },
+  "mode": "exploit",
+  "settings": {
+   "voice": "Puck",
+   "music_bpm": 116,
+   "length": "short"
+  },
+  "experiment": null,
+  "concept": {
+   "format": "Before / after transformation of a real piece of work",
+   "story": "Small shop owners waste hundreds trying to shoot high-end lifestyle video ads for basic inventory. Dropping a flat smartphone product photo into Dream Machine generates a sweeping, photorealistic cinematic camera pan around the item. The final result looks like a Nike agency spent ten grand on production.",
+   "emotion": "surprise",
+   "total": 44
+  },
+  "created": "2026-12-15T05:20:54.077687Z",
+  "final_caption": "You do not need a studio or expensive gear to create high-end video ads for your shop.\n\nDrop any ordinary smartphone snapshot into Luma Dream Machine, ask for a cinematic camera pan, and it animates your still image into a polished product clip.\n\nHonest take: small background details can warp slightly if your prompt is too complex, so keep the movement subtle.\n\nGrab our free starter guide in bio.\n\nWhat product in your store needs a commercial?\n\n\ud83c\udf81 Free guide: link in bio\nAI voiceover \u00b7 not sponsored\n\n#aitools #smallbusiness #productivity #toolhourai #smallbusinesstips",
+  "sound_check": {
+   "verdict": "fix",
+   "scores": {
+    "voice_clarity": 9,
+    "script_match": 5,
+    "noise": 9,
+    "music_balance": 9,
+    "transitions": 9,
+    "energy": 9
+   },
+   "problems": [
+    "0:18 - 0:20: Voiceover reads the script stage direction 'Pause for' aloud before 'Boom!'."
+   ],
+   "heard": "Stop scrolling. Watch this boring mug become pure cinema. Meet Luma Dream Machine. It animates literally anything. Step one: Upload any basic phone photo. Step two: Type your move. Cinematic orbit with rising steam. Pause for- Boom! A Hollywood-level commercial ready in two minutes. Follow Tool Hour AI for your daily AI shortcut."
+  },
+  "id": "2026-12-15-luma-dream-machine-turn-flat-product-pho",
+  "seconds": 29.8,
+  "file": "v/2026-12-15-luma-dream-machine-turn-flat-product-pho.mp4",
+  "buffer_posts": {
+   "instagram": "6b20cfd5116c75075ce52c76",
+   "youtube": "6b20cfd5eb329bc9ebc7f76d"
+  },
+  "auto_published": false,
+  "video_url": "https://ramaniharsh06-crypto.github.io/toolhourai-autopilot/v/2026-12-15-luma-dream-machine-turn-flat-product-pho.mp4"
  }
 ]

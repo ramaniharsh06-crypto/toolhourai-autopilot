@@ -1,6 +1,6 @@
-# Tool Hour AI autopilot report — 2026-12-13
+# Tool Hour AI autopilot report — 2026-12-15
 
-Videos made: **12** · with stats: **12**
+Videos made: **13** · with stats: **13**
 
 ## Top videos
 | Score | Pillar | Tool | Topic |
@@ -19,13 +19,13 @@ Videos made: **12** · with stats: **12**
 - **experiments**: voice=Puck (0.0×), music_bpm=116 (0.0×), length=short (0.0×)
 
 ## Growth Analyst
-- Every video across all 12 entries currently shows 0 views, 0 reactions, 0 comments, and an engagement score of 0.0.
-- Data tracking appears broken or videos are completely failing to index, as zero impressions have been converted into views.
-- With only 12 total posts and 0 recorded interactions, the dataset is far too small and flat to evaluate performance by format, hook, or pillar.
-- Every individual tool tested (from Notion AI to NotebookLM) has a sample size of exactly n=1, preventing any tool-specific performance conclusions.
-- Variations in production experiments (e.g., voice=Puck vs Leda, BPM 116 vs 124) show identical flatline metrics, meaning technical or distribution blockers precede creative impact.
+- Every single video in this dataset recorded zero views, zero engagement, and a performance score of 0.0.
+- The dataset spans 13 videos posted between November 9 and December 13, 2026, showing a consistent lack of distribution across all posts.
+- Testing 13 different AI tools across 6 content pillars yielded zero metrics, indicating an account-level or posting issue rather than a topic issue.
+- Sample sizes for individual variables (such as 13 distinct tools with n=1 each) are too small to evaluate content preferences due to the lack of engagement data.
+- Data confirms that neither hook styles nor content formats are driving reach under the current posting configuration.
 
 **Next moves:**
-1. Verify the YouTube API pipeline and analytics tracking to ensure external performance metrics are actually being fetched and stored.
-1. Confirm video visibility settings directly on the YouTube channel to verify that uploads are set to Public and not Private or Unlisted.
-1. Pause production testing across new formats and hooks until at least one video verifies inbound impressions and non-zero tracking data.
+1. Audit YouTube channel settings, visibility (ensure videos are public), and platform standing to fix potential shadowbans or technical upload issues.
+1. Verify tracking setup and API integration to ensure YouTube metrics and views are pulling correctly into the database.
+1. Pause creating new content variations until at least one video successfully registers non-zero view metrics.
